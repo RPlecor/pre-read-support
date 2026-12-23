@@ -37,7 +37,7 @@ Google traite ces échanges dans le cadre de votre utilisation de YouTube. Ils p
 
 Pre-read utilise les données uniquement pour fournir ses fonctions de lecture de vidéos YouTube. L’éditeur ne vend pas ces données, ne les utilise pas pour la publicité, le profilage commercial, l’entraînement de modèles ou l’évaluation de la solvabilité, et ne les transfère pas à des tiers à des fins étrangères à ces fonctions. L’extension ne contient pas de service de mesure d’audience.
 
-L’utilisation des informations reçues des API Google et leur transfert par Pre-read respectent les [règles du Chrome Web Store relatives aux données utilisateur](https://developer.chrome.com/docs/webstore/program-policies/user-data), y compris les [exigences d’utilisation limitée (Limited Use)](https://developer.chrome.com/docs/webstore/program-policies/limited-use).
+L’utilisation des informations reçues des API Google et leur transfert par Pre-read respectent les [règles du Chrome Web Store relatives aux données utilisateur](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), y compris les [exigences d’utilisation limitée (Limited Use)](https://developer.chrome.com/docs/webstore/program-policies/limited-use).
 
 ## Cette page et vos questions
 
